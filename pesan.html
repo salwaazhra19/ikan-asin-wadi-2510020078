@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Ikan Wadi dan Ikan Asin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header-utama">
+    <a href="index.html" class="logo"><span>Khas NagaraIkan</span></a>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+
+    <nav class="navbar">
+        <ul class="menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="pesan.html" class="aktif">Pesan</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+    <main class="kontainer">
+        <h2 class="judul-bagian">Formulir Pemesanan</h2>
+
+            <form class="form-pesan" id="formPesan">
+                <fieldset>
+                    <legend>Data Pemesanan</legend>
+                    <p>
+                        <label for="nama">Nama Lengkap</label><br>
+                        <input type="text" id="nama" name="nama" placeholder="contoh:Siti Aisyah" required>
+                    </p>
+                    <p>
+                        <label for="wa">Nomor WhatsApp</label><br>
+                        <input type="tel" id="wa" name="wa" placeholder="08xxxxxxxxxx" required>
+                    </p>
+                    <p>
+                        <label for="alamat">Alamat Pengantaran</label><br>
+                        <textarea id="alamat" none="alamat" rows="3" cols="40" required></textarea>
+                    </p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Masukkan email" required >
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detail Pesanan</legend>
+                    <p>
+                        <label for="Ikan">Pilih Ikan</label><br>
+                        <select id="Ikan" name="Ikan">
+                            <option value="90000">Wadi Patin - Rp90.000</option>
+                            <option value="80000">Ikan Asin Sapet - Rp80.000</option>
+                            <option value="150000">Ikan Asin Telang - Rp150.000</option>
+                            <option value="78000">Pakasam - Rp78.000</option>
+                            <option value="100000">Ikan Asin Gabus - Rp100.000</option>
+                            <option value="85000">Wadi Hintalu Haruan - Rp.150.000</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="jumlah">Jumlah</label><br>
+                        <input type="number" id="jumlah" name="jumlah" min="1" value="1">
+                    </p>
+                    <p>
+                        <label for="tanggal">Tanggal Antar</label><br>
+                        <input type="date" id="tanggalAntar" name="tanggal" required>
+                    </p>
+                    <p>
+                        Metode Pemabayaran:<br>
+                        <input type="radio" id="cod" name="bayar" value="cod" checked>
+                        <label for="cod">Bayar di tempat (COD)</label><br>
+                        <input type="radio" id="transfer" name="bayar" value="transfer">
+                        <label for="transfer">Transfer Bank</label>
+                    </p>
+                    <p>
+                        <input type="checbox" id="kartu" name="kartu">
+                        <label for="kartu">Tambah kartu ucapan (gratis)</label>
+                    </p>
+                    <p class="total">Total Bayar: <span id="total">Rp.90.000</span></p>
+                    <p id="pesanError" class="error"></p>
+                </fieldset>
+                    <p>
+                        <button type="submit">Kirim Pesanan</button>
+                        <button type="reset">Ulangi</button>
+                    </p>
+            </form>
+            <div id="ringkasan" class="ringkasan"></div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
